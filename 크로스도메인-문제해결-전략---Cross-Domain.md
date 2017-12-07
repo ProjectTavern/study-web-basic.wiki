@@ -1,11 +1,8 @@
 출처:
 
-[[WEB TECH NEWS] Cross Domain 깨부수기 참 쉽게.](http://webtn.tistory.com/entry/javascriptCross-Domain-%EA%B9%A8%EB%B6%80%EC%88%98%EA%B8%B0)
-
-[[codeJS] JQUERY의 JSONP을 사용한 크로스 도메인간 통신](http://www.codejs.co.kr/jquery-jsonp/)
-
-[[스토브 훌로구] CrossDomain Ajax 호출#1: jQuery JSONP ajax 호출 이용.](http://stove99.tistory.com/10)
-
+[[WEB TECH NEWS] Cross Domain 깨부수기 참 쉽게.](http://webtn.tistory.com/entry/javascriptCross-Domain-%EA%B9%A8%EB%B6%80%EC%88%98%EA%B8%B0)<br>
+[[codeJS] JQUERY의 JSONP을 사용한 크로스 도메인간 통신](http://www.codejs.co.kr/jquery-jsonp/)<br>
+[[스토브 훌로구] CrossDomain Ajax 호출#1: jQuery JSONP ajax 호출 이용.](http://stove99.tistory.com/10)<br>
 [Final.Data: ajax 크로스도메인 문제해결 / [Ajax] CrossDomain 설정](https://m.blog.naver.com/PostView.nhn?blogId=youngram2&logNo=220129424078&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
 
 <hr>
