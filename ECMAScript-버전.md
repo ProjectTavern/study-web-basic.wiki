@@ -17,3 +17,5 @@ ECMAScript 5.1 / 2011.06. : ECMA-262를 ISO/IEC 16262:2011 국제표준 3판과 
 ECMAScript 6 / 2015.06. : 6판에는 클래스와 모듈 같은 복잡한 응용 프로그램을 작성하기 위한 새로운 문법이 추가되었다. 하지만 이러한 문법의 의미는 5판의 strict mode와 같은 방법으로 정의된다. 이 판은 "ECMAScript Harmony" 혹은 "ES6 Harmony" 등으로 불리기도 한다.
 
 ECMAScript 7 / 2016.06. : 6판에 이어서 새로운 언어 기능이 추가된 7판을 출판했다.
+
+ECMAScript 8 / 2017. : [ZeroCho님 블로그: ES2017의 중대한 변화](https://www.zerocho.com/category/EcmaScript/post/58cea165ab6eaa00180c5234)
