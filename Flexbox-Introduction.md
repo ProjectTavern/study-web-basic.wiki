@@ -1,6 +1,6 @@
 # What is FlexBox?
 
-Reference: Traversy Media Youtube channel(with http://scratchpad.io/)
+Reference: [Traversy Media Youtube channel - Flexbox CSS in 20 minutes](https://www.youtube.com/watch?v=JJSoEo8JSnc)(with http://scratchpad.io/)
 
 ### A CSS3 layout mode that provides an easy and clean way to arrange items within a container.
 
