@@ -4,7 +4,7 @@ ECMAScript 2 / 1998.08. : ECMA-262를 ISO/IEC 16262 표준과 맞추는 작업
 
 ECMAScript 3 / 1999.12. : do-while, 정규표현식, 새 문자열 메소드(concat, match, replace, slice, split과 정규표현식 지원), 예외처리, 기타
 
-ECMAScript 4 / 폐기, 2008.07. : ECMAScript 4는 ML로 작성한 자바스크립트의 다음 버전 프로토타입이었지만, TC39는 이 버전을 수용하지 않았습니다. 교착 상태에 빠지는 것을 막기 위해 위원회는 2008년 7월 말에 모여 4가지 핵심 결론에 동의하게 됩니다.(http://mzl.la/1oNTUiG)
+[ECMAScript 4 / 폐기, 2008.07.](http://mzl.la/1oNTUiG) : ECMAScript 4는 ML로 작성한 자바스크립트의 다음 버전 프로토타입이었지만, TC39는 이 버전을 수용하지 않았습니다. 교착 상태에 빠지는 것을 막기 위해 위원회는 2008년 7월 말에 모여 4가지 핵심 결론에 동의하게 됩니다.
 1. ECMASciprt3를 점진적으로 업데이트 => ECMAScript5
 2. ECMAScript4에서 제안된 것보다는 덜 급진적이지만, ECMAScript3을 점진적으로 업데이트한 것보다는 더 발전된 새 주요 버전 생성. 하모니. 하모니는 ECMAScript6, ECMAScript7로 나뉠 것.
 3. 패키지와 네임스페이스, 빠른 바인딩 등 ECMAScript4의 기능 일부는 제외
