@@ -3,6 +3,7 @@ parseFloat()는 값을 먼저 문자열로 파싱한 다음 앞 공백을 잘라
 
 <br>
 이러한 이유로 ..
+
 ~~~javascript
 > Number(false)
 < 0
