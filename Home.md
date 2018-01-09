@@ -11,3 +11,4 @@
 
 
 [커서.....ㅠㅠ](https://stackoverflow.com/questions/2444430/how-to-get-a-word-under-cursor-using-javascript)
+[커서.......](http://bos.kr/kwa-manual_v-1344)
