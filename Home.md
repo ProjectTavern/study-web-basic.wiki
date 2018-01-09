@@ -8,3 +8,6 @@
 
 
 [참고용](https://m.blog.naver.com/PostView.nhn?blogId=writer0713&logNo=220499119278&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
+
+
+[커서.....ㅠㅠ](https://stackoverflow.com/questions/2444430/how-to-get-a-word-under-cursor-using-javascript)
