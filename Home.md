@@ -13,4 +13,4 @@
 [커서.....ㅠㅠ](https://stackoverflow.com/questions/2444430/how-to-get-a-word-under-cursor-using-javascript)
 [커서.......](http://bos.kr/kwa-manual_v-1344)
 
-292p 확인 다시 점.. 
+292p ~ 298p 확인 다시 점.. 
