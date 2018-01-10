@@ -16,3 +16,5 @@
 292p ~ 298p 확인 다시 점.. 
 
 [코드 공유](http://blog.gaerae.com/2015/06/quick-code-sharing.html)
+
+[Great Explain Flexbox I think](https://www.vobour.com/book/view/69EsBitxZMrnmrsNa)
