@@ -21,4 +21,6 @@
 
 [매터리얼 디자인](https://material.io/guidelines/material-design/introduction.html#)
 
-[인풋박스 잘만드는사람)[https://webdesign.tutsplus.com/ko/tutorials/css-experiments-with-a-search-form-input-and-button--cms-22069]
+[인풋박스 잘만드는사람](https://webdesign.tutsplus.com/ko/tutorials/css-experiments-with-a-search-form-input-and-button--cms-22069)
+
+[css 관련](http://www.thenoodleincident.com/)
