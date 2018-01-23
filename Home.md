@@ -29,4 +29,4 @@
 
 [당신이 알아야할 ㅊㄴㄴ 30가지](https://code.tutsplus.com/ko/tutorials/the-30-css-selectors-you-must-memorize--net-16048)
 
-[NodeJS Cluster?](http://programmingsummaries.tistory.com/384)
+[NodeJS Cluster? 감성 프로그래밍](http://programmingsummaries.tistory.com/384)
